@@ -188,6 +188,16 @@ The dashboard includes:
 4. **NXDOMAIN Investigation:** Top 10 clients generating NXDOMAIN responses.
 5. **Suspicious DNS Activity:** Potential beaconing, tunnelling indicators, unusual DNS query patterns, and high-volume activity.
 
+### Dashboard Screenshots
+
+![Dashboard Overview](Dashboard/01-dashboard-overview.png)
+
+![DNS Traffic Analysis](Dashboard/02-dns-traffic-analysis.png)
+
+![NXDOMAIN Investigation](Dashboard/04-nxdomain-investigation.png)
+
+![Suspicious DNS Activity](Dashboard/05-suspicious-dns-activity.png)
+
 ## Alert Configuration
 
 A scheduled alert named **High NXDOMAIN Activity Detection** was configured in Splunk.
@@ -199,6 +209,10 @@ A scheduled alert named **High NXDOMAIN Activity Detection** was configured in S
 - Sends an email notification containing the alert details.
 
 This demonstrates how Splunk can be configured to notify security analysts when suspicious DNS activity is detected.
+
+### Alert Screenshots
+
+![NXDOMAIN Alert Email](Alerts/06-nxdomain-alert-email.png)
 
 ## Key Findings
 
@@ -216,25 +230,6 @@ The analysis produced the following results:
 The investigation also identified clients with high NXDOMAIN counts, repeated DNS request patterns, and unusual DNS query names.
 
 These observations provide useful investigation leads for further security analysis.
-
-## Repository Structure
-
-```text
-DNS-Log-Analysis-Splunk/
-│
-├── Dashboard/
-│   ├── 01-dashboard-overview.png
-│   ├── 02-dns-traffic-analysis.png
-│   ├── 03-dns-failure-analysis.png
-│   ├── 04-nxdomain-investigation.png
-│   └── 05-suspicious-dns-activity.png
-│
-├── Alerts/
-│   ├── 06-nxdomain-alert-email.png
-│   └── 07-alert-configuration.png
-│
-└── README.md
-```
 
 ## Limitations
 
